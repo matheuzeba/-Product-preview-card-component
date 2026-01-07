@@ -1,0 +1,28 @@
+.text-large {
+    font-family: 'Fraunces', sans-serif;
+    font-size: 3.2rem;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.text-cart {
+    font-size: 1.4rem;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+.text-description {
+    font-size: 1.4rem;
+    line-height: 1.6;
+}
+
+.text-product {
+    font-size: 1.2rem;
+    letter-spacing: 5px;
+    line-height: 1.2;
+}
+
+.text-discount {
+    font-size: 1.3rem;
+    line-height: 1.2;
+}
