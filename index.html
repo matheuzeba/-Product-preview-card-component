@@ -11,6 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/index.css">
   <link rel="stylesheet" href="css/text-presets.css">
+  <link rel="stylesheet" href="css/colors.css">
 
 
   <title>Frontend Mentor | Product preview card component</title>
@@ -19,10 +20,12 @@
 <body>
 
   <article>
-    <picture>
-      <source media="(min-width: 768px)" srcset="./images/image-product-desktop.jpg">
-      <img src="./images/image-product-mobile.jpg" alt="perfume" >
-    </picture>
+    <div class="img-wrapper">
+      <picture>
+        <source media="(min-width: 768px)" srcset="./images/image-product-desktop.jpg">
+        <img src="./images/image-product-mobile.jpg" alt="perfume" >
+      </picture>
+    </div>
 
     <main>
       <p class="text-product">Perfume</p>
@@ -34,9 +37,9 @@
         <p class="text-discount">$169.99</p>
       </div>
 
-      <a href="#" class="text-cart">
+      <a href="#" >
         <img src="images/icon-cart.svg" alt="icon cart">
-         Add to Cart
+        <p class="text-cart">Add to Cart</p>
       </a>
     </main>
   </article>
